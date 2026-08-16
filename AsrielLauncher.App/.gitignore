@@ -1,0 +1,23 @@
+## Visual Studio / Roslyn / MSBuild
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.sln.docstates
+
+## Build outputs
+[Bb]in/
+[Oo]bj/
+[Lls]og/
+[Lls]ogs/
+build.log
+
+## User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Packages
+*.nupkg
+*.snupkg

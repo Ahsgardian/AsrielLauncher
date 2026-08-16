@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AsrielLauncher.App/AsrielLauncher.App.csproj" />
+  <Project Path="AsrielLauncher.Core/AsrielLauncher.Core.csproj" />
+  <Project Path="AsrielLauncher.Services/AsrielLauncher.Services.csproj" />
+</Solution>

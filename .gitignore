@@ -1,0 +1,6 @@
+﻿.vs/
+bin/
+obj/
+*.user
+build.log
+.aider*
