@@ -4,7 +4,7 @@
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         mc:Ignorable="d"
-        Title="WAND / Asriel Launcher" Height="720" Width="1280"
+        Title="Hey / Asriel Launcher" Height="720" Width="1280"
         WindowStartupLocation="CenterScreen"
         Background="#141414">
 
@@ -22,7 +22,7 @@
         <Border Grid.Row="0" Background="#111111" BorderThickness="0,0,0,1" BorderBrush="#2B2B2B" Padding="15,0">
             <DockPanel VerticalAlignment="Center">
                 <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
-                    <TextBlock Text="WAND" Foreground="White" FontSize="20" FontWeight="Black" Margin="0,0,15,0" VerticalAlignment="Center"/>
+                    <TextBlock Text="Hey" Foreground="White" FontSize="20" FontWeight="Black" Margin="0,0,15,0" VerticalAlignment="Center"/>
                     <TextBlock Text="Launcher" Foreground="#007ACC" FontSize="14" FontWeight="Bold" VerticalAlignment="Center" Margin="0,0,20,0"/>
                     <Button x:Name="BtnBack" Content="←" Background="Transparent" Foreground="#888888" BorderThickness="0" FontSize="16" Margin="0,0,5,0" Cursor="Hand"/>
                     <Button x:Name="BtnForward" Content="→" Background="Transparent" Foreground="#888888" BorderThickness="0" FontSize="16" Cursor="Hand"/>
