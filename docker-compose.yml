@@ -1,0 +1,16 @@
+version: '3.9'
+
+services:
+  modmanager:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: modmanager
+    volumes:
+      - ./data:/app/data
+      - ./mods:/app/mods
+    environment:
+      - PYTHONUNBUFFERED=1
+    # GUI support (requires Docker Desktop with WSL2 or similar)
+    stdin_open: true
+    tty: true

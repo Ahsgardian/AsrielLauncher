@@ -1,0 +1,10 @@
+*.pyc
+__pycache__/
+*.pyo
+*.egg-info/
+dist/
+build/
+.DS_Store
+.env
+mods/
+mods_config.json
